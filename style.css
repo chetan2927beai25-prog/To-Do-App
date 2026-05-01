@@ -1,0 +1,42 @@
+body {
+  font-family: Arial;
+  background-color: white;
+}
+
+.main {
+  display: flex;
+  width: 900px;
+  margin: 50px auto;
+  border: 1px solid gray;
+}
+
+.left {
+  width: 40%;
+  padding: 20px;
+  background-color: #f2f2f2;
+}
+
+.right {
+  width: 60%;
+  padding: 40px;
+}
+
+.right h1 {
+  font-size: 50px;
+  color: gray;
+}
+
+li {
+  list-style: none;
+  padding: 10px;
+  border-bottom: 1px solid lightgray;
+}
+
+button {
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+input {
+  padding: 8px;
+}
